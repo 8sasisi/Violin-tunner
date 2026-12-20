@@ -1,5 +1,7 @@
 # Violin Tuner
 
+A practical string-instrument tuner, beginning with standard violin tuning.
+
 A lightweight browser tuner for standard violin strings. Microphone audio is processed locally and is never recorded, uploaded, or persisted. No account or server is required. Microphone access works on localhost and on deployed HTTPS pages.
 
 The production build includes a web app manifest, 192 px and 512 px icons, and a generated service worker. It precaches the complete built app—including the pitch worker—so the tuner can reopen and run offline after its first successful load. Live tuning itself never depends on network access.
