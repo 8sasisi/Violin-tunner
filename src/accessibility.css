@@ -1,0 +1,25 @@
+.privacy,
+.eyebrow,
+.intro,
+.frequency,
+.meter-labels,
+.calibration > label,
+.string-chip small,
+.privacy-note,
+footer,
+.target,
+.cents small,
+.reference-control small {
+  color: #5f625a;
+}
+
+.status[data-state="clipped"] {
+  color: #8c332b;
+}
+
+.meter-labels,
+.eyebrow,
+.privacy,
+footer {
+  font-size: 10px;
+}
